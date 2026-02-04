@@ -1,0 +1,148 @@
+{
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "User avatar for Station Head",
+      "imageUrl": "https://images.unsplash.com/photo-1548544149-4835e62ee5b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc2NTI3ODAwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person face"
+    },
+    {
+      "id": "station-head",
+      "description": "Team member photo for Station Head, S.Satya Vamsi Achyuth Ram",
+      "imageUrl": "https://ik.imagekit.io/bhanuteja110/Radio/IMG-20251101-WA0008.jpg.jpeg",
+      "imageHint": "man professional"
+    },
+    {
+      "id": "deputy-station-head",
+      "description": "Team member photo for Deputy Station Head, G. Manitej Chowdary",
+      "imageUrl": "https://ik.imagekit.io/bhanuteja110/Radio/IMG_0308%20-%20Gadagottu%20Manitej%20chowdary.jpeg",
+      "imageHint": "man smiling"
+    },
+    {
+      "id": "rj-head",
+      "description": "Team member photo for RJ Head, Jahnavi Paruchuri",
+      "imageUrl": "https://ik.imagekit.io/bhanuteja110/Radio/IMG_20260125_111445%20-%20JAHNAVI%20PARUCHURI.jpg",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "creative-head",
+      "description": "Team member photo for Creative Head, A. Sai charitha",
+      "imageUrl": "https://ik.imagekit.io/bhanuteja110/Radio/RAV_1232%20-%20Alluru%20Charitha.jpeg",
+      "imageHint": "woman creative"
+    },
+    {
+      "id": "technical-head",
+      "description": "Team member photo for Technical Head, Nallamothu Bhanuteja",
+      "imageUrl": "https://ik.imagekit.io/bhanuteja110/WhatsApp%20Image%202025-09-12%20at%2013.43.09_62291c4c.jpg?updatedAt=1762627213780",
+      "imageHint": "man tech"
+    },
+    {
+      "id": "broadcasting-head",
+      "description": "Team member photo for Broadcasting Head",
+      "imageUrl": "https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=800&auto=format&fit=crop",
+      "imageHint": "person microphone"
+    },
+    {
+      "id": "video-editing-head",
+      "description": "Team member photo for Video Editing Head, Kanipakam Dilip Sai Nath Reddy",
+      "imageUrl": "https://ik.imagekit.io/bhanuteja110/Radio/IMG_0149%20-%20Sai%20reddy.jpeg",
+      "imageHint": "man editing"
+    },
+    {
+      "id": "pr-head",
+      "description": "Team member photo for PR & Marketing Head, Gali Bala Bharath",
+      "imageUrl": "https://ik.imagekit.io/bhanuteja110/Radio/IMG_0078(1)%20-%20Mr.hacker.png",
+      "imageHint": "man professional"
+    },
+    {
+      "id": "designing-head",
+      "description": "Team member photo for Designing Head, Duggi Abhigna",
+      "imageUrl": "https://ik.imagekit.io/bhanuteja110/Radio/IMG-20260122-WA0030%20-%20abhigna_%20Duggi.jpg",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "event-1",
+      "description": "A placeholder image for a radio event",
+      "imageUrl": "https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb25jZXJ0JTIwY3Jvd2R8ZW58MHx8fHwxNzY5MzgwNDMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "concert crowd"
+    },
+    {
+      "id": "event-2",
+      "description": "A placeholder image for a radio event",
+      "imageUrl": "https://images.unsplash.com/photo-1622386010273-646e12d1c02f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkaiUyMGNvbnNvbGV8ZW58MHx8fHwxNzY5NDQ2MTIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dj console"
+    },
+    {
+      "id": "event-3",
+      "description": "A placeholder image for a radio event",
+      "imageUrl": "https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGl2ZSUyMG11c2ljfGVufDB8fHx8MTc2OTQxNjUzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "live music"
+    },
+    {
+      "id": "event-samyak",
+      "imageUrl": "https://images.unsplash.com/photo-1620736287754-0647f41d1c61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb2xsZWdlJTIwZmVzdHxlbnwwfHx8fDE3Njk2NjQ0NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "college fest",
+      "description": "Samyak event"
+    },
+    {
+      "id": "event-podcasts",
+      "imageUrl": "https://images.unsplash.com/photo-1581464628523-fa4f91e15dc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb2RjYXN0JTIwcmVjb3JkaW5nfGVufDB8fHx8MTc2OTY2NDQ0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "podcast recording",
+      "description": "Podcasts event"
+    },
+    {
+      "id": "event-yuva",
+      "imageUrl": "https://images.unsplash.com/photo-1763639700554-05bbc741768b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx5b3V0aCUyMGV2ZW50fGVufDB8fHx8MTc2OTY2NDQ0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "youth event",
+      "description": "Yuva event"
+    },
+    {
+      "id": "event-ethnic",
+      "imageUrl": "https://images.unsplash.com/photo-1758913340758-88d5719d37f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxldGhuaWMlMjB3ZWFyfGVufDB8fHx8MTc2OTU4Mjg2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ethnic wear",
+      "description": "Ethnic day event"
+    },
+    {
+      "id": "event-funfesta",
+      "imageUrl": "https://images.unsplash.com/photo-1642056447310-b2163a0218b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmdW4lMjBnYW1lc3xlbnwwfHx8fDE3Njk2NjQ0NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fun games",
+      "description": "Funfesta event"
+    },
+    {
+      "id": "event-resonance",
+      "imageUrl": "https://images.unsplash.com/photo-1675894839714-621551ce9564?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYXJld2VsbCUyMGV2ZW50fGVufDB8fHx8MTc2OTY2NDQ0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farewell event",
+      "description": "Resonance event"
+    },
+    {
+      "id": "event-drugs",
+      "imageUrl": "https://images.unsplash.com/photo-1763168555657-00921f695ffd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXdhcmVuZXNzJTIwY2FtcGFpZ258ZW58MHx8fHwxNzY5NjMyNTk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "awareness campaign",
+      "description": "Say no to drugs event"
+    },
+    {
+      "id": "event-sil",
+      "imageUrl": "https://images.unsplash.com/photo-1759922378146-8e143fb47cd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdHVkZW50JTIwZXZlbnR8ZW58MHx8fHwxNzY5NjI0MjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student event",
+      "description": "SIL event"
+    },
+    {
+      "id": "event-vasantham",
+      "imageUrl": "https://images.unsplash.com/photo-1621832985143-e8b8b093e3b7?q=80&w=800&auto=format&fit=crop",
+      "imageHint": "saree fashion",
+      "description": "Vasantham event"
+    },
+    {
+      "id": "event-udbav",
+      "imageUrl": "https://images.unsplash.com/photo-1543349689-9b4d4263e86e?q=80&w=800&auto=format&fit=crop",
+      "imageHint": "talent show",
+      "description": "Udbav event"
+    },
+    {
+      "id": "event-carnival",
+      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=800&auto=format&fit=crop",
+      "imageHint": "music festival",
+      "description": "Carnival event"
+    }
+  ]
+}
